@@ -33,3 +33,4 @@ Funcionalidade: API da plataforma Testa aí QA
     Quando consulto a conta pela API sem token
     Então a API responde com o status 401
     E a resposta traz a mensagem "Token ausente, inválido ou expirado."
+
